@@ -53,10 +53,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=kamaLc73&hide_border=true&background=0A0D14&ring=3FB950&fire=3FB950&currStreakNum=7EE787&sideNums=7EE787&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=7D8590&stroke=30363D" width="80%" alt="Contribution streak" />
 </p>
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamaLc73/kamaLc73/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/kamaLc73/kamaLc73/output/snake.svg" alt="Snake eating my contributions" width="100%" />
-</picture>
