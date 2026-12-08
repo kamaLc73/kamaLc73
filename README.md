@@ -15,10 +15,10 @@
 ### Latest projects
 
 <p align="center">
-  <a href="https://github.com/kamaLc73/clearspace"><img src="./cards/clearspace.svg" width="32%" alt="Clearspace" /></a>
-  <a href="https://github.com/kamaLc73/book-companion"><img src="./cards/book-companion.svg" width="32%" alt="Book Companion" /></a>
-  <a href="https://github.com/kamaLc73/RAG-Chatbot"><img src="./cards/rag-rcar-cnra.svg" width="32%" alt="RAG Chatbot" /></a>
+  <a href="https://kamal-dehbi.vercel.app/"><img src="./cards/carousel.svg" width="100%" alt="Recent projects carousel" /></a>
 </p>
+
+<p align="center"><sub><a href="https://github.com/kamaLc73/clearspace">Clearspace</a> &nbsp;·&nbsp; <a href="https://github.com/kamaLc73/book-companion">Book Companion</a> &nbsp;·&nbsp; <a href="https://github.com/kamaLc73/RAG-Chatbot">RAG Chatbot</a> &nbsp;·&nbsp; <a href="https://github.com/kamaLc73/music-recognition">Music Recognition</a> &nbsp;·&nbsp; <a href="https://github.com/kamaLc73/real-time-fraud-detection">Fraud Detection</a> &nbsp;·&nbsp; <a href="https://github.com/kamaLc73/youtube-sentiment-analysis">YouTube Sentiment</a></sub></p>
 
 <br>
 
