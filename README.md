@@ -66,8 +66,6 @@
 ### Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kamaLc73&theme=github_dark" width="100%" alt="Contribution details" />
-  <br>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kamaLc73&theme=github_dark" width="49%" alt="Stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kamaLc73&theme=github_dark" width="49%" alt="Languages" />
   <br>
