@@ -2,7 +2,9 @@
 
 # Kamal Dehbi
 
-I write Python that does the boring work for you.
+<a href="https://kamal-dehbi.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=560&lines=I+write+Python+that+does+the+boring+work;Training+models+%E2%86%92+breaking+models;It+works+on+my+machine;pip+install+everything;git+commit+-m+%22small+fix%22+(847+files)" alt="Typing animation" />
+</a>
 
 [More projects](https://kamal-dehbi.vercel.app/)
 
@@ -27,18 +29,47 @@ I write Python that does the boring work for you.
 
 ### Stack
 
-| | |
-|---|---|
-| **Languages** | Python, Java, C/C++, JavaScript, TypeScript, SQL |
-| **ML / AI** | PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain, YOLO, OpenCV |
-| **Data** | Pandas, Spark, Kafka, Hadoop |
-| **Web** | React, FastAPI, Flask, Node.js |
-| **Databases** | PostgreSQL, MySQL, MongoDB |
-| **Tools** | Docker, Git, Linux, AWS, MLflow |
+<table>
+  <tr>
+    <td width="110"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,r,scala" /></td>
+  </tr>
+  <tr>
+    <td><b>ML / AI</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />
+      <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" height="48" alt="Hugging Face" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=kafka" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" height="48" alt="Spark" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hadoop/hadoop-original.svg" height="48" alt="Hadoop" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web & DB</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,fastapi,flask,nodejs,postgres,mysql,mongodb" /></td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,git,linux,aws,vscode" /></td>
+  </tr>
+</table>
 
 <br>
 
-```bash
-$ git commit -m "small fix"
- 847 files changed
-```
+### Stats
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kamaLc73&theme=github_dark" width="100%" alt="Contribution details" />
+  <br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kamaLc73&theme=github_dark" width="49%" alt="Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kamaLc73&theme=github_dark" width="49%" alt="Languages" />
+  <br>
+  <img src="https://streak-stats.demolab.com/?user=kamaLc73&theme=github-dark-blue&hide_border=true&background=0D1117" width="70%" alt="Streak" />
+</div>
