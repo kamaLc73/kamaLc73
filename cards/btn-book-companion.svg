@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="38" viewBox="0 0 174 38">
+<g transform="translate(4,4)"><polygon points="4,0 166,0 166,4 170,4 170,30 166,30 166,34 4,34 4,30 0,30 0,4 4,4" fill="#0f3d1c"/></g>
+<polygon points="4,0 166,0 166,4 170,4 170,30 166,30 166,34 4,34 4,30 0,30 0,4 4,4" fill="#0d1117" stroke="#3fb950" stroke-width="2" shape-rendering="crispEdges"/>
+<text x="85.0" y="22" text-anchor="middle" font-family='ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace' font-size="14" font-weight="700" fill="#7ee787">&gt; Book Companion</text>
+</svg>
