@@ -1,4 +1,4 @@
-<a href="https://kamal-dehbi.vercel.app/"><img src="./cards/header.svg" width="100%" alt="kamaLc73: view my portfolio" /></a>
+<a href="https://kamal-dehbi.vercel.app/"><img src="./cards/banner-bc39c46.svg" width="100%" alt="kamaLc73: view my portfolio" /></a>
 
 <br>
 
