@@ -8,15 +8,6 @@
   <a href="https://kamal-dehbi.vercel.app/"><img src="./cards/carousel-g1.svg" width="100%" alt="Latest projects carousel" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/kamaLc73/clearspace"><img src="./cards/btn-clearspace.svg" height="38" alt="Clearspace" title="Open Clearspace on GitHub" /></a>
-  <a href="https://github.com/kamaLc73/book-companion"><img src="./cards/btn-book-companion.svg" height="38" alt="Book Companion" title="Open Book Companion on GitHub" /></a>
-  <a href="https://github.com/kamaLc73/RAG-Chatbot"><img src="./cards/btn-rag-chatbot.svg" height="38" alt="RAG Chatbot" title="Open RAG Chatbot on GitHub" /></a>
-  <a href="https://github.com/kamaLc73/music-recognition"><img src="./cards/btn-music-recognitio.svg" height="38" alt="Music Recognition" title="Open Music Recognition on GitHub" /></a>
-  <a href="https://github.com/kamaLc73/real-time-fraud-detection"><img src="./cards/btn-real-time-fraud-.svg" height="38" alt="Fraud Detection" title="Open Fraud Detection on GitHub" /></a>
-  <a href="https://github.com/kamaLc73/youtube-sentiment-analysis"><img src="./cards/btn-youtube-sentimen.svg" height="38" alt="YouTube Sentiment" title="Open YouTube Sentiment on GitHub" /></a>
-</p>
-
 <br>
 
 ### Stack

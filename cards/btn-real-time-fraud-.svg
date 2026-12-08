@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="182" height="38" viewBox="0 0 182 38">
-<g transform="translate(4,4)"><polygon points="4,0 174,0 174,4 178,4 178,30 174,30 174,34 4,34 4,30 0,30 0,4 4,4" fill="#0f3d1c"/></g>
-<polygon points="4,0 174,0 174,4 178,4 178,30 174,30 174,34 4,34 4,30 0,30 0,4 4,4" fill="#0d1117" stroke="#3fb950" stroke-width="2" shape-rendering="crispEdges"/>
-<text x="89.0" y="22" text-anchor="middle" font-family='ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace' font-size="14" font-weight="700" fill="#7ee787">&gt; Fraud Detection</text>
-</svg>
