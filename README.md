@@ -1,14 +1,12 @@
-<a href="https://kamal-dehbi.vercel.app/"><img src="./cards/banner-green1.svg" width="100%" alt="kamaLc73: view my portfolio" /></a>
+### Hello, World
 
-<br>
+<a href="https://kamal-dehbi.vercel.app/"><img src="./cards/banner-green1.svg" width="100%" alt="kamaLc73: view my portfolio" /></a>
 
 ### Latest projects
 
 <p align="center">
   <a href="https://kamal-dehbi.vercel.app/"><img src="./cards/carousel-g1.svg" width="100%" alt="Latest projects carousel" /></a>
 </p>
-
-<br>
 
 ### Stats
 
