@@ -1,99 +1,42 @@
-<div align="center">
+## Hi, I'm Kamal
 
-# Hi, I'm Kamal Dehbi 👋
+I just finished my engineering degree in Data Science and AI at ENSAM Rabat, Morocco.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=2600&pause=700&color=58A6FF&center=true&vCenter=true&width=640&lines=Data+Scientist;Data+Engineer;Machine+Learning+Engineer;AI+%2F+Gen+AI+Engineer;Professional+Googler;Bug+Creator+%26+Fixer;Senior+pip+install+Engineer" alt="Roles, slowly going off the rails" />
+People keep asking me the difference between a data analyst, a data engineer and a data scientist. Honestly? Only God knows. I've done a bit of all three.
 
-**Data, AI & Big Data Engineer** · freshly graduated from **ENSAM Rabat** 🇲🇦
+What I actually do is simple: I take the boring, repetitive tasks off your plate and give them to a machine.
 
-*I take the repetitive tasks off your plate, and hand them to a model.*
+I've worked at CDG Prévoyance, Digiteam Archytas Conseil and Bank Al-Maghrib. Right now I'm looking for my first full-time job (a.k.a. plugging into the Matrix).
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-kamal--dehbi.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kamal-dehbi.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kamal--dehbi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamal-dehbi/)
-<img src="https://komarev.com/ghpvc/?username=kamaLc73&style=for-the-badge&color=58A6FF&label=VISITORS" alt="Profile views" />
+Portfolio: [kamal-dehbi.vercel.app](https://kamal-dehbi.vercel.app/)<br>
+LinkedIn: [in/kamal-dehbi](https://www.linkedin.com/in/kamal-dehbi/)
 
-</div>
+### Some things I made
 
----
+- [RAG Chatbot RCAR/CNRA](https://github.com/kamaLc73/RAG-Chatbot): reads thousands of pages nobody wants to read and answers you in seconds. You can even talk to it.
+- [Real-Time Fraud Detection](https://github.com/kamaLc73/real-time-fraud-detection): checks every bank payment the second it happens. Scammers hate it.
+- [YouTube Sentiment](https://github.com/kamaLc73/youtube-sentiment-analysis): tells you if a video's comments are pure love or a war zone.
+- [Music Recognition](https://github.com/kamaLc73/music-recognition): my own Shazam. Spotify, call me.
+- [Earthquake Early Warning](https://github.com/kamaLc73/Seismic-GNSS-CNN): guesses how strong a quake is while the ground is still shaking.
+- [License Plate Detection](https://github.com/kamaLc73/Plate-recognition): reads Moroccan plates, Arabic letters included.
+- [Smart Parking](https://github.com/kamaLc73/Smart-Parking): a green light when a spot is free. That's it, that's the project.
+- [Book Companion](https://github.com/kamaLc73/book-companion): double-click a word in a PDF or EPUB and it explains it.
+- [Clearspace](https://github.com/kamaLc73/clearspace): my C: drive kept filling up, so I wrote my own cleaner.
 
-## 🧑‍💻 `whoami`
+The rest is on my portfolio. It has a terminal, try typing `fortune`.
 
-People keep asking me the difference between a data analyst, a data engineer and a data scientist. Honestly? Only God knows. I've been all three, sometimes before lunch.
+### What I use
 
-```python
-class Kamal:
-    home_base     = "Rabat, Morocco (open to relocation)"
-    school        = "ENSAM Rabat · Data Science & AI engineering"
-    experience    = ["CDG Prévoyance", "Digiteam Archytas Conseil", "Bank Al-Maghrib"]
-    focus         = ["LLM & RAG systems", "Computer Vision", "Real-time pipelines (Kafka, Spark)", "MLOps"]
-    fav_language  = "Python"            # Java when forced
-    debugger      = "print()"           # don't tell anyone
-    looking_for   = "My first full-time role (a.k.a. plugging into the Matrix)"
+Mostly Python. Java when someone forces me.
 
-    def status(self):
-        return "Available now ✅"
-```
+- ML and AI: PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain, YOLO, OpenCV
+- Data: Pandas, Spark, Kafka, Hadoop, Power BI
+- Web: React, FastAPI, Flask, Node.js
+- Databases: PostgreSQL, MySQL, MongoDB
+- The rest: Docker, Git, Linux, AWS, MLflow
 
----
+### Fun fact
 
-## 🚀 Things I've built
+I debug with `print()`. Don't tell anyone.
 
-| Project | What it actually does |
-|---|---|
-| 🤖 **[RAG Chatbot RCAR/CNRA](https://github.com/kamaLc73/RAG-Chatbot)** | Reads thousands of pages nobody wants to read and answers in seconds. You can even talk to it. |
-| 🛡️ **[Real-Time Fraud Detection](https://github.com/kamaLc73/real-time-fraud-detection)** | A bank bodyguard that checks every payment the second it happens. Scammers hate him. |
-| 💬 **[YouTube Sentiment MLOps](https://github.com/kamaLc73/youtube-sentiment-analysis)** | One click and you know if a video's comments are pure love or a war zone. |
-| 🎵 **[Music Recognition](https://github.com/kamaLc73/music-recognition)** | My own Shazam. A few seconds of a song and it names it. Spotify, call me. |
-| 🌍 **[Earthquake Early Warning](https://github.com/kamaLc73/Seismic-GNSS-CNN)** | The ground shakes and it already knows how strong the quake will be, before anyone panics. |
-| 🚗 **[License Plate Detection](https://github.com/kamaLc73/Plate-recognition)** | Reads any plate, Arabic letters included, in a flash. Speed cameras are jealous. |
-| 🅿️ **[Smart Parking (IoT)](https://github.com/kamaLc73/Smart-Parking)** | Ended the eternal hunt for a parking spot. Green light, free spot. |
-| 📚 **[Book Companion](https://github.com/kamaLc73/book-companion)** | A reading buddy for PDFs and EPUBs. Explains any word. Never spoils the ending. |
-| 🧹 **[Clearspace](https://github.com/kamaLc73/clearspace)** | My C: drive kept filling up, so I built my own cleaner. It explains every file before touching it. |
-
-<sub>More (with the serious, jargon-filled descriptions) on the <a href="https://kamal-dehbi.vercel.app/">portfolio</a>. There's a recruiter mode. And a terminal. Try <code>fortune</code>.</sub>
-
----
-
-## 🛠️ Toolbox
-
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,r,scala,js,ts,html,css&perline=10" alt="Languages" />
-
-**ML, AI & Data**
-<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,kafka,hadoop,spark&perline=10" alt="ML & Data" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white" />
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-
-**Web, Databases & Ops**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,fastapi,flask,nodejs,postgres,mysql,mongodb,docker,aws,jenkins,linux,git&perline=12" alt="Web & Ops" />
-
----
-
-## 📊 Proof I touch grass occasionally (and GitHub the rest of the time)
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kamaLc73&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamaLc73&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kamaLc73&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</div>
-
----
-
-<div align="center">
-
-```console
-$ fortune
-The model hits 99% accuracy. On the training set.
-```
-
-**Open to full-time roles, freelance and collaborations.** Slide into my [LinkedIn](https://www.linkedin.com/in/kamal-dehbi/) DMs, I answer faster than my models train.
-
-</div>
+If you have a job, a project or just a question, send me a message on [LinkedIn](https://www.linkedin.com/in/kamal-dehbi/).
