@@ -4,16 +4,18 @@
 
 ### Latest projects
 
-<p align="center">
-  <a href="https://github.com/kamaLc73/clearspace"><img src="./cards/card-clearspace-g2.svg" width="32%" alt="Clearspace" /></a>
-  <a href="https://github.com/kamaLc73/book-companion"><img src="./cards/card-book-companion-g2.svg" width="32%" alt="Book Companion" /></a>
-  <a href="https://github.com/kamaLc73/RAG-Chatbot"><img src="./cards/card-rag-chatbot-g2.svg" width="32%" alt="RAG Chatbot" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/kamaLc73/music-recognition"><img src="./cards/card-music-recognitio-g2.svg" width="32%" alt="Music Recognition" /></a>
-  <a href="https://github.com/kamaLc73/real-time-fraud-detection"><img src="./cards/card-real-time-fraud--g2.svg" width="32%" alt="Fraud Detection" /></a>
-  <a href="https://github.com/kamaLc73/youtube-sentiment-analysis"><img src="./cards/card-youtube-sentimen-g2.svg" width="32%" alt="YouTube Sentiment" /></a>
-</p>
+<table>
+  <tr>
+    <td><a href="https://github.com/kamaLc73/clearspace"><img src="./cards/card-clearspace-g4.svg" width="300" alt="Clearspace" title="Clearspace" /></a></td>
+    <td><a href="https://github.com/kamaLc73/book-companion"><img src="./cards/card-book-companion-g4.svg" width="300" alt="Book Companion" title="Book Companion" /></a></td>
+    <td><a href="https://github.com/kamaLc73/RAG-Chatbot"><img src="./cards/card-rag-chatbot-g4.svg" width="300" alt="RAG Chatbot" title="RAG Chatbot" /></a></td>
+    <td><a href="https://github.com/kamaLc73/music-recognition"><img src="./cards/card-music-recognitio-g4.svg" width="300" alt="Music Recognition" title="Music Recognition" /></a></td>
+    <td><a href="https://github.com/kamaLc73/real-time-fraud-detection"><img src="./cards/card-real-time-fraud--g4.svg" width="300" alt="Fraud Detection" title="Fraud Detection" /></a></td>
+    <td><a href="https://github.com/kamaLc73/youtube-sentiment-analysis"><img src="./cards/card-youtube-sentimen-g4.svg" width="300" alt="YouTube Sentiment" title="YouTube Sentiment" /></a></td>
+  </tr>
+</table>
+
+<p align="right"><sub>scroll sideways for more &rarr;</sub></p>
 
 <br>
 
@@ -46,7 +48,7 @@
 
 ### Stats
 
-<img src="./cards/stats-g1.svg" width="100%" alt="GitHub stats and top languages" />
+<img src="./cards/stats.svg" width="100%" alt="GitHub stats and top languages" />
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=kamaLc73&hide_border=true&background=0A0D14&ring=3FB950&fire=3FB950&currStreakNum=7EE787&sideNums=7EE787&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=7D8590&stroke=30363D" width="80%" alt="Contribution streak" />

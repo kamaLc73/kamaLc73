@@ -3,8 +3,8 @@
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
 .title{font-size:21px;font-weight:700;fill:#e6edf3} .desc{font-size:13.5px;fill:#9da7b3}
 .pill{font-size:12px;font-weight:600;fill:#7ee787} .tag{font-size:11.5px;font-weight:700;fill:#fff;letter-spacing:.4px}
-.card{opacity:0;animation:slide 9s cubic-bezier(.65,0,.35,1) 0.00s infinite}
-@keyframes slide{0%{opacity:0;transform:translateX(120px)}12%{opacity:1;transform:translateX(0)}82%{opacity:1;transform:translateX(0)}94%,100%{opacity:0;transform:translateX(-120px)}}
+.card{opacity:0;animation:up .7s ease-out 0.00s forwards}
+@keyframes up{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
 .glow{animation:glow 3s ease-in-out 0.00s infinite}
 @keyframes glow{0%,100%{opacity:.4}50%{opacity:1}}
 .open{font-size:12px;font-weight:600;fill:#3fb950}
