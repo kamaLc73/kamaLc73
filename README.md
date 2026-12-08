@@ -2,9 +2,9 @@
 
 # Kamal Dehbi
 
-Data & AI engineer. I write Python that does the boring work for you.
+I write Python that does the boring work for you.
 
-[Portfolio](https://kamal-dehbi.vercel.app/) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/kamal-dehbi/)
+[More projects](https://kamal-dehbi.vercel.app/)
 
 </div>
 
