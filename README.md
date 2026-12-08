@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=%24+python+automate_boring_stuff.py;%24+git+commit+-m+%22small+fix%22+%23+847+files;%24+pip+install+everything;%24+echo+%22it+works+on+my+machine%22" alt="Typing animation" />
 </a>
 
-<a href="https://kamal-dehbi.vercel.app/"><img src="https://img.shields.io/badge/see_everything_on_the_portfolio-1F6FEB?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://kamal-dehbi.vercel.app/"><img src="./cards/portfolio-button.svg" height="56" alt="View my portfolio" /></a>
 
 </div>
 
