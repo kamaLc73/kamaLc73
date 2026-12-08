@@ -16,15 +16,15 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kamaLc73/RAG-Chatbot"><img src="https://kamal-dehbi.vercel.app/projects/rag-rcar-cnra.jpg" width="100%" alt="RAG Chatbot" /></a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/kamaLc73/RAG-Chatbot"><img src="https://kamal-dehbi.vercel.app/projects/rag-rcar-cnra.jpg" height="190" alt="RAG Chatbot" /></a>
       <h4><a href="https://github.com/kamaLc73/RAG-Chatbot">RAG Chatbot</a></h4>
       Reads thousands of pages nobody wants to read and answers in seconds. You can even talk to it.
       <br><br>
       <sub><code>Vespa · FastAPI · React · Ollama</code></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kamaLc73/real-time-fraud-detection"><img src="https://kamal-dehbi.vercel.app/projects/fraud-detection.svg" width="100%" alt="Fraud Detection" /></a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/kamaLc73/real-time-fraud-detection"><img src="https://kamal-dehbi.vercel.app/projects/fraud-detection.svg" height="190" alt="Fraud Detection" /></a>
       <h4><a href="https://github.com/kamaLc73/real-time-fraud-detection">Fraud Detection</a></h4>
       Checks every payment the second it happens. Scammers hate it.
       <br><br>
@@ -32,15 +32,15 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kamaLc73/youtube-sentiment-analysis"><img src="https://kamal-dehbi.vercel.app/projects/youtube-sentiment-v2.jpg" width="100%" alt="YouTube Sentiment" /></a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/kamaLc73/youtube-sentiment-analysis"><img src="https://kamal-dehbi.vercel.app/projects/youtube-sentiment-v2.jpg" height="190" alt="YouTube Sentiment" /></a>
       <h4><a href="https://github.com/kamaLc73/youtube-sentiment-analysis">YouTube Sentiment</a></h4>
       One click and you know if the comments are pure love or a war zone.
       <br><br>
       <sub><code>scikit-learn · FastAPI · Chrome extension</code></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kamaLc73/music-recognition"><img src="https://kamal-dehbi.vercel.app/projects/music-recognition.jpg" width="100%" alt="Music Recognition" /></a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/kamaLc73/music-recognition"><img src="https://kamal-dehbi.vercel.app/projects/music-recognition.jpg" height="190" alt="Music Recognition" /></a>
       <h4><a href="https://github.com/kamaLc73/music-recognition">Music Recognition</a></h4>
       My own Shazam. A few seconds of a song and it names it.
       <br><br>
@@ -48,15 +48,15 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kamaLc73/Seismic-GNSS-CNN"><img src="https://kamal-dehbi.vercel.app/projects/EEWGNSS.png" width="100%" alt="Earthquake Warning" /></a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/kamaLc73/Seismic-GNSS-CNN"><img src="https://kamal-dehbi.vercel.app/projects/EEWGNSS.png" height="190" alt="Earthquake Warning" /></a>
       <h4><a href="https://github.com/kamaLc73/Seismic-GNSS-CNN">Earthquake Warning</a></h4>
       Guesses how strong a quake is while the ground is still shaking.
       <br><br>
       <sub><code>TensorFlow · Keras · NumPy</code></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kamaLc73/Plate-recognition"><img src="https://kamal-dehbi.vercel.app/projects/Licence-Plate-CNN.jpg" width="100%" alt="Plate Recognition" /></a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/kamaLc73/Plate-recognition"><img src="https://kamal-dehbi.vercel.app/projects/Licence-Plate-CNN.jpg" height="190" alt="Plate Recognition" /></a>
       <h4><a href="https://github.com/kamaLc73/Plate-recognition">Plate Recognition</a></h4>
       Reads Moroccan plates, Arabic letters included. Speed cameras are jealous.
       <br><br>
@@ -64,15 +64,15 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kamaLc73/book-companion"><img src="https://kamal-dehbi.vercel.app/projects/book-companion.jpg" width="100%" alt="Book Companion" /></a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/kamaLc73/book-companion"><img src="https://kamal-dehbi.vercel.app/projects/book-companion.jpg" height="190" alt="Book Companion" /></a>
       <h4><a href="https://github.com/kamaLc73/book-companion">Book Companion</a></h4>
       Double-click a word in a PDF or EPUB and it explains it. Never spoils the ending.
       <br><br>
       <sub><code>JavaScript · Neutralinojs · pdf.js</code></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kamaLc73/clearspace"><img src="https://kamal-dehbi.vercel.app/projects/clearspace.jpg" width="100%" alt="Clearspace" /></a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/kamaLc73/clearspace"><img src="https://kamal-dehbi.vercel.app/projects/clearspace.jpg" height="190" alt="Clearspace" /></a>
       <h4><a href="https://github.com/kamaLc73/clearspace">Clearspace</a></h4>
       My C: drive kept filling up, so I wrote my own cleaner.
       <br><br>
