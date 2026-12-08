@@ -14,31 +14,11 @@
 
 ### Latest projects
 
-<table>
-  <tr>
-    <td width="33%" valign="top" align="center">
-      <a href="https://github.com/kamaLc73/clearspace"><img src="https://kamal-dehbi.vercel.app/projects/clearspace.jpg" height="130" alt="Clearspace" /></a>
-      <h4><a href="https://github.com/kamaLc73/clearspace">Clearspace</a></h4>
-      My C: drive kept filling up, so I wrote my own cleaner.
-      <br><br>
-      <sub><code>Python · Win32 API · NTFS</code></sub>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <a href="https://github.com/kamaLc73/book-companion"><img src="https://kamal-dehbi.vercel.app/projects/book-companion.jpg" height="130" alt="Book Companion" /></a>
-      <h4><a href="https://github.com/kamaLc73/book-companion">Book Companion</a></h4>
-      Double-click a word in a PDF or EPUB and it explains it. Never spoils the ending.
-      <br><br>
-      <sub><code>JavaScript · Neutralinojs · pdf.js</code></sub>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <a href="https://github.com/kamaLc73/RAG-Chatbot"><img src="https://kamal-dehbi.vercel.app/projects/rag-rcar-cnra.jpg" height="130" alt="RAG Chatbot" /></a>
-      <h4><a href="https://github.com/kamaLc73/RAG-Chatbot">RAG Chatbot</a></h4>
-      Reads thousands of pages nobody wants to read and answers in seconds.
-      <br><br>
-      <sub><code>Vespa · FastAPI · React · Ollama</code></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/kamaLc73/clearspace"><img src="./cards/clearspace.svg" width="32%" alt="Clearspace" /></a>
+  <a href="https://github.com/kamaLc73/book-companion"><img src="./cards/book-companion.svg" width="32%" alt="Book Companion" /></a>
+  <a href="https://github.com/kamaLc73/RAG-Chatbot"><img src="./cards/rag-rcar-cnra.svg" width="32%" alt="RAG Chatbot" /></a>
+</p>
 
 <br>
 
