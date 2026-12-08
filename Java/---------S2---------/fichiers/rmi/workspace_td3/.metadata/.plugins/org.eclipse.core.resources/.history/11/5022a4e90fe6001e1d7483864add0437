@@ -1,9 +1,0 @@
-package beans;
-
-public class Personne {
-	private int id ;
-	private String name ;
-	private int id ;
-	private int id ;
-	
-}
