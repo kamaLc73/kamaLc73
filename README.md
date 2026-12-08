@@ -71,3 +71,10 @@
   <br>
   <img src="https://streak-stats.demolab.com/?user=kamaLc73&theme=github-dark-blue&hide_border=true&background=0D1117" width="70%" alt="Streak" />
 </div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamaLc73/kamaLc73/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/kamaLc73/kamaLc73/output/snake.svg" alt="Snake eating my contributions" width="100%" />
+</picture>
