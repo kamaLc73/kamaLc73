@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=200&section=header&text=Dehbi%20Kamal&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=code%20that%20does%20the%20boring%20work&descSize=18&descAlignY=60&descAlign=50" width="100%" alt="Dehbi Kamal" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=200&section=header&text=Dehbi%20Kamal&fontSize=58&fontColor=FFFFFF&fontAlignY=45&animation=fadeIn" width="100%" alt="Dehbi Kamal" />
 
 <div align="center">
 
