@@ -3,9 +3,9 @@ import os, urllib.request
 
 USER = os.environ.get("GH_USER", "kamaLc73")
 BASE = "https://github-profile-summary-cards.vercel.app/api/cards/{}?username={}&theme=github_dark"
-CARDS = {"stats": "stats-b.svg", "repos-per-language": "langs-b.svg"}
+CARDS = {"stats": "stats-b2.svg", "repos-per-language": "langs-b2.svg"}
 SWAP = {
-    "#0366d6": "#58a6ff",   # titles -> blue
+    "#0366d6": "#4493f8",   # titles -> blue
     "#0d1117": "#0a0d14",   # background -> banner background
     "#2e343b": "#30363d",   # outline
 }

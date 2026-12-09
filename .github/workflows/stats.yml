@@ -23,5 +23,5 @@ jobs:
         run: |
           git config user.name "kamaLc73"
           git config user.email "126430069+kamaLc73@users.noreply.github.com"
-          git add cards/stats-b.svg cards/langs-b.svg
+          git add cards/stats-b2.svg cards/langs-b2.svg
           git diff --cached --quiet || (git commit -m "Update stats cards" && git push)
