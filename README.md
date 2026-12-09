@@ -1,11 +1,11 @@
-<img src="./cards/title-hello-px2.svg" height="17" alt="// Hello, world" />
+<img src="./cards/title-hello-s.svg" height="22" alt="// Hello, world" />
 
 <a href="https://kamal-dehbi.vercel.app/"><img src="./cards/banner-green1.svg" width="100%" alt="kamaLc73: view my portfolio" /></a>
 
-<img src="./cards/title-projects-px2.svg" height="17" alt="// Latest projects" />
+<img src="./cards/title-projects-s.svg" height="22" alt="// Latest projects" />
 
 <a href="https://kamal-dehbi.vercel.app/"><img src="./cards/carousel-g2.svg" width="100%" alt="Latest projects carousel" /></a><br>
-<img src="./cards/title-stats-px2.svg" height="17" alt="// Stats" />
+<img src="./cards/title-stats-s.svg" height="22" alt="// Stats" />
 
 <p align="center">
   <img src="./cards/stats.svg" width="28.2%" alt="Stats" />
