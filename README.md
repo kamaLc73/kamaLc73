@@ -4,7 +4,7 @@
 
 <img src="./cards/title-projects-b.svg" height="22" alt="// Latest projects" />
 
-<a href="https://kamal-dehbi.vercel.app/"><img src="./cards/carousel-b1.svg" width="100%" alt="Latest projects carousel" /></a><br>
+<a href="https://kamal-dehbi.vercel.app/"><img src="./cards/carousel-b2.svg" width="100%" alt="Latest projects carousel" /></a><br>
 <img src="./cards/title-stats-b.svg" height="22" alt="// Stats" />
 
 <p align="center">
