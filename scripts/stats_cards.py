@@ -1,11 +1,11 @@
-"""Downloads the profile summary cards and recolors them to match the README (green titles, dark background, outline)."""
+"""Downloads the profile summary cards and recolors them to match the README (blue titles, dark background, outline)."""
 import os, urllib.request
 
 USER = os.environ.get("GH_USER", "kamaLc73")
 BASE = "https://github-profile-summary-cards.vercel.app/api/cards/{}?username={}&theme=github_dark"
-CARDS = {"stats": "stats.svg", "repos-per-language": "langs.svg"}
+CARDS = {"stats": "stats-b.svg", "repos-per-language": "langs-b.svg"}
 SWAP = {
-    "#0366d6": "#3fb950",   # titles -> green
+    "#0366d6": "#58a6ff",   # titles -> blue
     "#0d1117": "#0a0d14",   # background -> banner background
     "#2e343b": "#30363d",   # outline
 }
