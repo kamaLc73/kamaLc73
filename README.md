@@ -1,6 +1,6 @@
 <img src="./cards/title-hello-b2.svg" height="22" alt="// Hello, world" />
 
-<a href="https://kamal-dehbi.vercel.app/"><img src="./cards/banner-blue2.svg" width="100%" alt="kamaLc73: view my portfolio" /></a>
+<a href="https://kamal-dehbi.vercel.app/"><img src="./cards/banner-blue2.svg?v=e253cc7" width="100%" alt="kamaLc73: view my portfolio" /></a>
 
 <img src="./cards/title-projects-b2.svg" height="22" alt="// Latest projects" />
 
