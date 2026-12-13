@@ -24,7 +24,7 @@
 .bar{fill:#161b22}
 .rain{animation:fall linear infinite;font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:15px}
 @keyframes fall{0%{transform:translateY(-300px)}100%{transform:translateY(420px)}}
-.hand{animation:tap 3s ease-in-out infinite}@keyframes tap{0%,62%{transform:translate(0,30px)}82%{transform:translate(0,10px)}88%,96%{transform:translate(0,0)}100%{transform:translate(0,30px)}}
+.hand{animation:tap 3s ease-in-out infinite}@keyframes tap{0%,68%{transform:translate(0,30px)}88%,96%{transform:translate(0,0)}100%{transform:translate(0,30px)}}
 </style>
 <defs>
 <linearGradient id="txt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4493f8"/><stop offset=".55" stop-color="#4493f8"/><stop offset="1" stop-color="#4493f8"/></linearGradient>
